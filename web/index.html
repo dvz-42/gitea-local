@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>gitea.local</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="hero">
+      <p class="eyebrow">Курсовая работа по web-администрированию</p>
+      <h1>gitea.local</h1>
+      <p class="lead">
+        Локальный Git-сервер для заметок из Obsidian. Пользователь может
+        зарегистрироваться, создавать свои репозитории, загружать файлы,
+        просматривать их через веб-интерфейс и отслеживать историю версий.
+      </p>
+
+      <div class="actions">
+        <a class="button button-primary" href="/gitea/user/login">Войти</a>
+        <a class="button button-secondary" href="/gitea/user/sign_up">Зарегистрироваться</a>
+      </div>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h2>Минимальный функционал</h2>
+        <ul>
+          <li>регистрация и вход в систему;</li>
+          <li>отдельные репозитории для каждого пользователя;</li>
+          <li>создание и удаление репозиториев;</li>
+          <li>добавление файлов и папок;</li>
+          <li>просмотр содержимого репозитория прямо в Gitea.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Связь с Obsidian</h2>
+        <ul>
+          <li>папка <code>obsidian-vault/</code> открывается как vault в Obsidian;</li>
+          <li>изменения отправляются в Gitea через ручные git-команды;</li>
+          <li>заметки и папки появляются в интерфейсе Gitea;</li>
+          <li>история изменений хранится как обычная Git-история.</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="footer">
+      Основной интерфейс Gitea: <code>http://gitea.local/gitea/</code>
+    </footer>
+  </main>
+</body>
+</html>
