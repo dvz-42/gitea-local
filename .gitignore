@@ -1,0 +1,4 @@
+.env
+obsidian-vault/.git
+__pycache__/
+*.pyc
